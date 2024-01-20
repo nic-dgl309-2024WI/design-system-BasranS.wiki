@@ -2,8 +2,11 @@
 # Outback Nursery Site Redesign
 
 ## Business goals
-* User engagement
-* Sales growth
-* Customer Education
+* Enhance user engagement
+* Increase sales
+* Boost brand awareness
 
 ## User personas
+
+1. ## Sarah 
+2. 
