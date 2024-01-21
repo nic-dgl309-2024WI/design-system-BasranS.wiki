@@ -43,7 +43,7 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 
 * Logo
 * Navigation menu 
-      Home 
+      > Home 
       Plants
       About us 
       Contact us 
