@@ -222,7 +222,7 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * A welcoming gratitude message
 * Highlighted strong customer testimonials with video or image
 
-3. Bio 
+3. Biography 
 
 * Customer Image
 * Biography of customer
@@ -273,7 +273,7 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * Steps to get a certificate
 * Call-to-action for Contact Us page (Get yours today!)
 
-5. footer
+6. footer
 
 * Contact information
 * Location map
