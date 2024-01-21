@@ -42,7 +42,13 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 1. Header
 
 * Logo
-* Navigation menu (Home, Plants, About us, Contact us, Testimonials, Guide)
+* Navigation menu 
+      * Home 
+      * Plants
+      * About us 
+      * Contact us 
+      * Testimonials 
+      * Guide
 * Search bar
 * User profile icon
 * Shopping cart icon
@@ -88,7 +94,6 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 5. About us
 
 * Story of nursery
-* Mission and values of nursery
 * Favourite websites
 * Team images and detailed information
 * Call-to-action for About Us page (Let's engage)
