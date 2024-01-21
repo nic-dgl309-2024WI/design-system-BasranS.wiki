@@ -43,12 +43,7 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 
 * Logo
 * Navigation menu 
-      > Home 
-      Plants
-      About us 
-      Contact us 
-      Testimonials 
-      Guide
+  (Home, Plants, About us, Contact us, Testimonials, Guide)
 * Search bar
 * User profile icon
 * Shopping cart icon
