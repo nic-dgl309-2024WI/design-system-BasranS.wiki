@@ -10,15 +10,15 @@
 
 ## Uyanga Mongolia
 
-Uyanga is a 70-year-old retired woman, a nature-loving gardener, and an environmentalist who has devoted herself to gardening. She owns two gardens—one in her backyard and a smaller one on her apartment balcony. She spends most of her time enjoying the natural beauty of nature, cultivating flowers, vegetables, and herbs. Uyanga actively supports sustainable gardening practices and seeks eco-friendly solutions for her gardening needs.
+Uyanga is a retired woman, an environmentalist who owns two gardens in her house actively supports sustainable gardening practices, and seeks eco-friendly solutions for her gardening needs.
 
 ## Dr. Sherlyan Young
 
-Dr. Sherlyan is a 48-year-old Ayurvedic herbalist who has dedicated her career to the practice of Ayurvedic medicine and herbalism, bringing a wealth of knowledge and experience to her clients. She is deeply involved in traditional herbal remedies and wellness practices with a profound understanding of herbs, their properties, and their applications in promoting well-being.
+Dr. Sherlyan is an Ayurvedic herbalist who has a profound knowledge of different herbs and home remedies, bringing a wealth of knowledge and experience to her clients.
 
 ## Olivia Goldman
 
-Olivia is a 28-year-old female blogger and content creator. She is a garden enthusiast who shares her passion through an online blog and social media platforms. Olivia enjoys sharing personal gardening experiences, tips, and plant-related content. She captures the beauty of her garden and plants for visually appealing blog posts.
+Olivia is a female content creator and a garden enthusiast who shares her passion through social media platforms to showcase the beauty of her garden and plants for visually appealing blog posts.
 
 ## Need statements
 
@@ -26,14 +26,13 @@ Uyanga needs a way to cultivate her plants and decorate her gardens with sustain
 
 Dr. Sherlyan needs a way to get good Ayurvedic herbs so that she can provide effective herbal home remedies for her clients.
 
-Olivia needs a way to user-friendly blog platform and suitable types of equipment so that she can share her gardening content effectively.
+Olivia needs a way to capture their garden's beauty so that she can share her gardening content effectively.
 
 ## Call to actions
 
 * Enhance user engagement: Explore our space
 * Increase sales: Grab your happiness
 * Boost brand awareness: Join our green community
-* Customer Education: Master the art of gardening
 
 ## Content outline
 
@@ -43,10 +42,9 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 
 * Logo
 * Navigation menu 
-  (Home, Plants, About us, Contact us, Testimonials, Guide)
+  (Home, Plants, Testimonials, Guide, About us, Contact us)
 * Search bar
 * User profile icon
-* Shopping cart icon
 
 2. Footer
 
@@ -58,48 +56,34 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 
 ### Home page
 
-1. Header
-
-* Logo
-* Navigation menu
-* Search bar
-* User profile icon
-* Shopping cart icon
-
-2. Hero section
+1. Hero section
 
 * An attractive slider
 * Welcoming message 
 * Call-to-action for plants page (Explore our space)
 
-3. Plants
+2. Plants
 
 * Call-to-action for plants page (Glorify your gardens)
 * Feature the best-selling plants
 * Brief description 
 * Image
 
-4. Testimonials
+3. Testimonials
 
 * A title (Discover the stories behind our success)
 * Gratitude message
 * Video or images of customers
 * Call-to-action for testimonial page (Connect through stories)
 
-5. About us
+4. About us
 
 * Story of nursery
 * Favourite websites
 * Team images and detailed information
 * Call-to-action for About Us page (Let's engage)
 
-6. footer
-
-* Contact information
-* Location map
-* Signup form
-* Quick links
-* Social media links
+5. Gift certificates
 
 ### Plants
 
@@ -109,7 +93,6 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * Navigation menu
 * Search bar
 * User profile icon
-* Shopping cart icon
 
 2. Categories
 
@@ -144,7 +127,6 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * Navigation menu
 * Search bar
 * User profile icon
-* Shopping cart icon
 
 2. Our story
 
@@ -185,7 +167,6 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * Navigation menu
 * Search bar
 * User profile icon
-* Shopping cart icon
 
 2. Form 
 
@@ -214,7 +195,6 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * Navigation menu
 * Search bar
 * User profile icon
-* Shopping cart icon
 
 2. Introduction
 
@@ -249,7 +229,6 @@ Olivia needs a way to user-friendly blog platform and suitable types of equipmen
 * Navigation menu
 * Search bar
 * User profile icon
-* Shopping cart icon
 
 2. Importance
 
