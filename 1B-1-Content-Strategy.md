@@ -100,7 +100,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Add images of each plant individually
 * Add description and price
-* Call-to-action for Contact Us page(Grab your happiness)
+* Call-to-action for Contact Us page (Grab your happiness)
 
 3. Resource
 
@@ -183,7 +183,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 * Description of plant
 * Caring tips
 
-4. Annette's favourite
+4. Annette's favorite
 
 * Top 10 list of distinct plant categories
 * Description
