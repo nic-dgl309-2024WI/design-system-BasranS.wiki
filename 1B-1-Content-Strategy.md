@@ -60,7 +60,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * An attractive slider
 * Welcoming message 
-* Call-to-action for plants page (Explore our space)
+* Call-to-action for About Us page (Explore our space)
 
 2. Plants
 
@@ -100,7 +100,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Add images of each plant individually
 * Add description and price
-* Call-to-action to shop (Grab your happiness)
+* Call-to-action for plants page(Grab your happiness)
 
 3. Resource
 
@@ -124,7 +124,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Available plants
 * Variety of plants
-* Call-to-action for plants page (Shop now)
+* Call-to-action for plants page (Start your tree journey!)
 
 4. Customers
 
@@ -143,7 +143,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Contact details 
 * Operating hours and location 
-* Guide page call-to-action link (Learn more)
+* Call-to-action for Contact Us page(Reach Out to Us!)
 
 ### Testimonials
 
@@ -166,18 +166,18 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 ### Guide
 
-1. Importance
+1. Importance of plants
 
 * A knowledgeable message regarding plants
 * Image of plant
 
-2. Tips
+2. Tips to grow
 
 * Before planting tips
 * After planting tips
 * Spacing requirements for planting
 
-3. Popular
+3. Popular Plants
 
 * Popular plant image
 * Description of plant
