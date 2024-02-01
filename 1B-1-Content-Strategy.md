@@ -86,7 +86,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 5. Gift certificates
 
 * Steps to get a certificate
-* Call-to-action for Contact Us page (Get yours today!)
+* Call-to-action for Contact Us page (Give yourself a gift!)
 
 ### Plants
 
