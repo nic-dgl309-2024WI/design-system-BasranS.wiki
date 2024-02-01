@@ -143,7 +143,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Contact details 
 * Operating hours and location 
-* Call-to-action for Contact Us page(Reach Out to Us!)
+* Call-to-action for Contact Us page (Reach Out to Us!)
 
 ### Testimonials
 
