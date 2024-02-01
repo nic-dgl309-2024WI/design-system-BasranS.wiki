@@ -42,7 +42,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Logo
 * Navigation menu 
-  (Home, Plants, Testimonials, Guide, About us, Contact us)
+  ( Home, Plants, Testimonials, Guide, About us, Contact us)
 * Search bar
 * User profile icon
 
@@ -85,180 +85,109 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 5. Gift certificates
 
+* Steps to get a certificate
+* Call-to-action for Contact Us page (Get yours today!)
+
 ### Plants
 
-1. Header
-
-* Logo
-* Navigation menu
-* Search bar
-* User profile icon
-
-2. Categories
+1. Categories
 
 * An informative message
 * Feature each plant category separately
 * Give description
 
-3. Listing 
+2. Listing 
 
 * Add images of each plant individually
 * Add description and price
 * Call-to-action to shop (Grab your happiness)
 
-4. Resource
+3. Resource
 
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
 
-5. footer
-
-* Contact information
-* Location map
-* Signup form
-* Quick links
-* Social media links
-
 ### About us
 
-1. Header
-
-* Logo
-* Navigation menu
-* Search bar
-* User profile icon
-
-2. Our story
+1. Our story
 
 * Foundation story
 * Foundation mission and values
 
-3. Our team
+2. Our team
 
 * Team member's name
 * images of the team members
 * biography of the team members
 
-4. Our nursery
+3. Our nursery
 
 * Available plants
 * Variety of plants
 * Call-to-action for plants page (Shop now)
 
-5. Customers
+4. Customers
 
 * Image or video of customers
 * Testimonials
 * Call-to-action for the testimonials page (Explore our community)
 
-6. footer
-
-* Contact information
-* Location map
-* Signup form
-* Quick links
-* Social media links
-
 ### Contact us
 
-1. Header
-
-* Logo
-* Navigation menu
-* Search bar
-* User profile icon
-
-2. Form 
+1. Form 
 
 * Signup Form
 * Subscribe button
 
-3. Customer support
+2. Customer support
 
 * Contact details 
 * Operating hours and location 
 * Guide page call-to-action link (Learn more)
 
-4. footer
-
-* Contact information
-* Location map
-* Signup form
-* Quick links
-* Social media links
-
 ### Testimonials
 
-1. Header
-
-* Logo
-* Navigation menu
-* Search bar
-* User profile icon
-
-2. Introduction
+1. Introduction
 
 * Title (What Our Customers Say?)  
 * A welcoming gratitude message
 * Highlighted strong customer testimonials with video or image
 
-3. Biography 
+2. Biography 
 
 * Customer Image
 * Biography of customer
 
-4. Contact information
+3. Contact information
 
 * Signup form
 * Contact details
 * Call-to-action for Contact Us page (Join our green community)
 
-5. footer
-
-* Contact information
-* Location map
-* Signup form
-* Quick links
-* Social media links
-
 ### Guide
 
-1. Header
-
-* Logo
-* Navigation menu
-* Search bar
-* User profile icon
-
-2. Importance
+1. Importance
 
 * A knowledgeable message regarding plants
 * Image of plant
 
-3. Tips
+2. Tips
 
 * Before planting tips
 * After planting tips
 * Spacing requirements for planting
 
-4. Popular
+3. Popular
 
 * Popular plant image
 * Description of plant
 * Caring tips
 
-5. Gift certificate
+4. Gift certificate
 
 * Steps to get a certificate
 * Call-to-action for Contact Us page (Get yours today!)
 
-6. footer
-
-* Contact information
-* Location map
-* Signup form
-* Quick links
-* Social media links
 
 
 
