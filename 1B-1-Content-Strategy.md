@@ -42,7 +42,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Logo
 * Navigation menu 
-  ( Home, Plants, Testimonials, Guide, About us, Contact us)
+  ( Home, Plants, Services, Testimonials, Guide, About us, Contact us)
 * Search bar
 * User profile icon
 
@@ -107,6 +107,10 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
 
+###Services
+
+1.
+
 ### About us
 
 1. Our story
@@ -134,7 +138,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 ### Contact us
 
-1. Form 
+1. Contact Form 
 
 * Signup Form
 * Subscribe button
@@ -183,7 +187,13 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 * Description of plant
 * Caring tips
 
-4. Gift certificate
+4. Annette's favourite
+
+* Top 10 list of distinct plant categories
+* Description
+
+
+5. Gift certificate
 
 * Steps to get a certificate
 * Call-to-action for Contact Us page (Get yours today!)
