@@ -42,7 +42,7 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Logo
 * Navigation menu 
-  ( Home, Plants, Services, Testimonials, Guide, About us, Contact us)
+  ( Home, Plants, Testimonials, Guide, About us, Contact us)
 * Search bar
 * User profile icon
 
@@ -100,16 +100,12 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Add images of each plant individually
 * Add description and price
-* Call-to-action for plants page(Grab your happiness)
+* Call-to-action for Contact Us page(Grab your happiness)
 
 3. Resource
 
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
-
-###Services
-
-1.
 
 ### About us
 
