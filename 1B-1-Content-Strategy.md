@@ -27,7 +27,7 @@ Uyanga needs a way to cultivate her plants and decorate her gardens with sustain
 
 Dr. Sherlyan needs a way to get good Ayurvedic herbs so that she can provide effective herbal home remedies for her clients.
 
-Olivia needs a way to capture their garden's beauty so that she can share her attractive gardening content.
+Olivia needs a way to capture their garden's beauty effectively so that she can share attractive gardening content.
 
 ## Call to actions
 
