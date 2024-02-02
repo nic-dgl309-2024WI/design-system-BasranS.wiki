@@ -107,7 +107,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
-* Give yourself a gift today(information regarding gift certificate)
+* Give yourself a gift today (information regarding gift certificate)
 * Call-to-action for Contact Us page (Unwrap Nature's gift!)
 
 ### About us
@@ -146,7 +146,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 2. Customer support
 
-* Follow us on Facebook and Instagram
+* Information about Facebook and Instagram
 * Call-to-action for About Us page (Join our green community!)
 
 ### Guide
