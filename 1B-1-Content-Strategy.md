@@ -83,7 +83,12 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Learn more from Facebook and Instagram 
 * Call-to-action for Contact Us page (Let's engage)
 
-5. Gift certificates
+5. Guide
+
+* Important information about plants with an image
+* Call-to-action for guide page (Cultivate your knowledge)
+
+6. Gift certificates
 
 * Steps to get a certificate
 * Call-to-action for Contact Us page (Give yourself a gift!)
