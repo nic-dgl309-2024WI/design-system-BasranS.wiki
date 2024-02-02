@@ -2,6 +2,7 @@
 # Outback Nursery Site Redesign
 
 ## Business goals
+
 * Enhance user engagement
 * Increase sales
 * Boost brand awareness
@@ -42,17 +43,16 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Logo
 * Navigation menu 
-  ( Home, Plants, Testimonials, Guide, About us, Contact us)
+  ( Home, Plants, Guide, About us, Contact us)
 * Search bar
-* User profile icon
 
 2. Footer
 
 * Contact information
 * Location map
-* Signup form
 * Quick links
 * Social media links
+* Disclaimer
 
 ### Home page
 
@@ -74,14 +74,14 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 * A title (Discover the stories behind our success)
 * Gratitude message
 * Video or images of customers
-* Call-to-action for testimonial page (Connect through stories)
+* Call-to-action for About Us page (Connect through stories)
 
 4. About us
 
 * Story of nursery
-* Favourite websites
 * Team images and detailed information
-* Call-to-action for About Us page (Let's engage)
+* Learn more from Facebook and Instagram 
+* Call-to-action for Contact Us page (Let's engage)
 
 5. Gift certificates
 
@@ -100,12 +100,15 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * Add images of each plant individually
 * Add description and price
+* Delivery details
 * Call-to-action for Contact Us page (Grab your happiness)
 
 3. Resource
 
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
+* Give yourself a gift today(information regarding gift certificate)
+* Call-to-action for Contact Us page (Unwrap Nature's gift!)
 
 ### About us
 
@@ -126,43 +129,25 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 * Variety of plants
 * Call-to-action for plants page (Start your tree journey!)
 
-4. Customers
+4. Testimonials
 
-* Image or video of customers
-* Testimonials
-* Call-to-action for the testimonials page (Explore our community)
+* Title (What Our Customers Say?)  
+* Highlighted strong customer testimonials with video or image
+* Testimonials of customers
+* Call-to-action for the About Us page (Blossoming stories)
 
 ### Contact us
 
 1. Contact Form 
 
-* Signup Form
-* Subscribe button
+* Contact details 
+* Operating hours and location 
+* Form for inquiries
 
 2. Customer support
 
-* Contact details 
-* Operating hours and location 
-* Call-to-action for Contact Us page (Reach Out to Us!)
-
-### Testimonials
-
-1. Introduction
-
-* Title (What Our Customers Say?)  
-* A welcoming gratitude message
-* Highlighted strong customer testimonials with video or image
-
-2. Biography 
-
-* Customer Image
-* Biography of customer
-
-3. Contact information
-
-* Signup form
-* Contact details
-* Call-to-action for Contact Us page (Join our green community)
+* Follow us on Facebook and Instagram
+* Call-to-action for About Us page (Join our green community!)
 
 ### Guide
 
@@ -170,6 +155,8 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 
 * A knowledgeable message regarding plants
 * Image of plant
+* Our favorite websites
+* Call-to-action for About Us page (Meet the green team!)
 
 2. Tips to grow
 
@@ -189,10 +176,6 @@ Olivia needs a way to capture their garden's beauty so that she can share her ga
 * Description
 
 
-5. Gift certificate
-
-* Steps to get a certificate
-* Call-to-action for Contact Us page (Get yours today!)
 
 
 
