@@ -88,8 +88,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 6. Gift certificates
 
-* Steps to get a certificate
-* Get your personalized gift
+* Give yourself a gift today (information regarding gift certificate)
 * Call-to-action for Contact Us page (Give yourself a gift!)
 
 ### Plants
@@ -117,7 +116,11 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Delivery and Order
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
-* Give yourself a gift today (information regarding gift certificate)
+
+5. Gift certificate
+
+* Steps to get a certificate
+* Get your personalized gift
 * Call-to-action for Contact Us page (Unwrap Nature's gift!)
 
 ### About us
