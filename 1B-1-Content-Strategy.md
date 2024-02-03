@@ -64,10 +64,8 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 2. Plants
 
-* Call-to-action for plants page (Glorify your gardens)
 * Feature the best-selling plants
-* Brief description 
-* Image
+* CTA for plant page for promotion offer (Unlock savings now!)
 
 3. Testimonials
 
@@ -80,23 +78,25 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 * Story of nursery
 * Team images and detailed information
-* Learn more from Facebook and Instagram 
 * Call-to-action for Contact Us page (Let's engage)
 
 5. Guide
 
+* Blogs and News
 * Important information about plants with an image
 * Call-to-action for guide page (Cultivate your knowledge)
 
 6. Gift certificates
 
 * Steps to get a certificate
+* Get your personalized gift
 * Call-to-action for Contact Us page (Give yourself a gift!)
 
 ### Plants
 
 1. Categories
 
+* Call-to-action for plants page (Glorify your gardens)
 * An informative message
 * Feature each plant category separately
 * Give description
@@ -105,11 +105,16 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 * Add images of each plant individually
 * Add description and price
-* Delivery details
 * Call-to-action for Contact Us page (Grab your happiness)
 
-3. Resource
+3. Annette's favorite
 
+* Top 10 list of distinct plant categories
+* Description
+
+4. Resource
+
+* Delivery and Order
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
 * Give yourself a gift today (information regarding gift certificate)
@@ -175,10 +180,9 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Description of plant
 * Caring tips
 
-4. Annette's favorite
 
-* Top 10 list of distinct plant categories
-* Description
+
+
 
 
 
