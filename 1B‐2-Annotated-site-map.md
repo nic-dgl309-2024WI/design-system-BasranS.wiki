@@ -1,2 +1,3 @@
 
-<img width="3233" alt="Nursery sitemap" src="https://github.com/nic-dgl309-2024WI/design-system-BasranS/assets/144393592/bd2e966c-8b90-4db9-bc3b-9f6740201f42">
+
+<img width="5556" alt="Nursery sitemap (1)" src="https://github.com/nic-dgl309-2024WI/design-system-BasranS/assets/144393592/cbd26bb3-abfe-40e0-925d-bca30051520c">
