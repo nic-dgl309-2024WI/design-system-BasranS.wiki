@@ -65,7 +65,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 2. Plants
 
 * Feature the best-selling plants
-* CTA for plant page for promotion offer (Unlock savings now!)
+* CTA to plant page for promotion offer (Unlock savings now!)
 
 3. Testimonials
 
@@ -77,7 +77,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 4. About us
 
 * Story of nursery
-* Team images and detailed information
+* Team images and their position
 * Call-to-action for Contact Us page (Let's engage)
 
 5. Guide
@@ -171,7 +171,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Our favorite websites
 * Call-to-action for About Us page (Meet the green team!)
 
-2. Tips to grow
+2. Tips to grow plants
 
 * Before planting tips
 * After planting tips
