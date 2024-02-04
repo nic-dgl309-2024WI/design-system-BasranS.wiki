@@ -113,6 +113,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 4. Resource
 
+* Promotion and Offers
 * Delivery and Order
 * Plants knowledge 
 * Call-to-action for guide page (Master the art of gardening)
@@ -168,6 +169,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 * A knowledgeable message regarding plants
 * Image of plant
+* Blogs and News
 * Our favorite websites
 * Call-to-action for About Us page (Meet the green team!)
 
