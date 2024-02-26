@@ -24,15 +24,15 @@ The feedback provides several areas for improvement. It suggests active link ind
 
 With the recommended feedback, I made various changes to the website.
 
-* I added an active link on every page Implement an identifier to clearly show the active page, offering users a visual cue of their current location on the website.
-* 
-* 
-* 
-* 
-*  
-* 
-*  
-* 
+* I added an active link on every page Implement an identifier to clearly show the active page, offering users a visual cue of their current location.
+* Refine hover states to meet accessibility standards, ensuring sufficient contrast for improved usability, especially for users with visual impairments.
+* Adjust color selections for better accessibility, emphasizing the importance of contrast between text and background colors.
+* Integrate neutral tones into background colors to enhance design balance and improve readability.
+* Provide detailed documentation on the uses and meanings behind each color swatch for clarity in future development.
+* Assign clear and consistent class names for each typeface used to improve code organization. 
+* Establish a clear and structured namespace for each class to enhance code readability.
+* Consistently use variables throughout the codebase for efficient global styling and easier updates.
+* Ensure a consistent and correct application of the BEM methodology.
 
 ## Reflection
 
