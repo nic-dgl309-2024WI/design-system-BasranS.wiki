@@ -22,6 +22,8 @@ The feedback provides several areas for improvement. It suggests active link ind
  
 ## Revisions
 
+With the recommended feedback, I made various changes to the website to elevate the user experience and overall engagement.
+
 * 
 * 
 * 
