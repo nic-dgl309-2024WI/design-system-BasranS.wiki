@@ -36,5 +36,5 @@ With the recommended feedback, I made various changes to the website.
 
 ## Reflection
 
-After review, it's evident that there are valuable opportunities to enhance the overall user experience and codebase organization. The consideration of introducing an identifier for active pages is crucial, as it directly impacts user navigation, providing a clear visual cue of their current location within the website. The emphasis on hover states for accessibility ensures that all users, including those with visual impairments, can interact seamlessly with the content. The recommendations for color selections and the incorporation of neutral tones underscore the importance of not only achieving aesthetic appeal but also prioritizing readability and design balance. 
+The feedback teaches me to focus on making websites easy for users, using colors that look good and are easy to see. It also stresses the need to organize and explain my code clearly so others can understand and work on it. It's a reminder that creating websites is an ongoing learning process, and I should keep improving to make better and more user-friendly sites.
 
