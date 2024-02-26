@@ -22,9 +22,9 @@ The feedback provides several areas for improvement. It suggests active link ind
  
 ## Revisions
 
-With the recommended feedback, I made various changes to the website to elevate the user experience and overall engagement.
+With the recommended feedback, I made various changes to the website.
 
-* 
+* I added an active link on every page Implement an identifier to clearly show the active page, offering users a visual cue of their current location on the website.
 * 
 * 
 * 
