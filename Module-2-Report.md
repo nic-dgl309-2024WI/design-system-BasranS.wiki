@@ -2,7 +2,7 @@
 
 ## Tasks
 
-* Design system template
+* Design System Template
 * Colours
 * Typefaces and fonts
 
