@@ -36,5 +36,5 @@ With the recommended feedback, I made various changes to the website.
 
 ## Reflection
 
-The feedback teaches me to focus on making websites easy for users, using colors that look good and are easy to see. It also stresses the need to organize and explain my code clearly so others can understand and work on it. It's a reminder that creating websites is an ongoing learning process, and I should keep improving to make better and more user-friendly sites.
+I learned about how crucial is to focus on making websites easy for users, using colors that look good and are easy to see. It also stresses the need to organize and explain my code clearly so others can understand and work on it. It's a reminder that creating websites is an ongoing learning process, and I should keep improving to make better and more user-friendly sites. Overall, creating websites is an ongoing learning process, and I should keep improving to make better and more user-friendly sites.
 
