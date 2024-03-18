@@ -44,6 +44,6 @@ Wireframes - The feedback provided on the wireframe to remove the contact page f
 
 ## Reflection
 
-These tasks taught me that making websites easy to read and consistent is super important. From this module, I learned about the significance of spacing and its impact on user comprehension. However, the most significant takeaway for me was the emphasis on maintaining consistent design elements. Overall, the instructions were easy to understand, but I struggled a bit with the container topics. Nevertheless, I believe I now have a stronger understanding of wireframing and design systems following the completion of this module.
+These tasks taught me that making websites easy to read and consistent is super important. From this module, I learned about the significance of spacing and its impact on user comprehension. However, the most significant takeaway for me was the emphasis on maintaining consistent design elements. Overall, the instructions were easy to understand, but I struggled a bit with the container topics. Nevertheless, I believe I now have a some understanding of wireframing and design systems following the completion of this module.
 
 
