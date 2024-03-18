@@ -9,7 +9,7 @@
 
 Spacing and Layout - The provided feedback for improvements needs the about me page which needs clearer images and a 60-80-character paragraph. Also, on the Colours page, ensure swatches are aligned and clearly labeled. Consistency in typography and better clarification of utility classes are also necessary for the overall understanding. Vertical spacing and naming conventions in containers and CSS to enhance organization. The accuracy of color utility classes for better utilization in the content. These adjustments will greatly enhance the user experience. 
 
-Wireframes - The feedback provided on the wireframe to remove the contact page from the navigation bar and breadcrumbs are missing on the website. There should be no plant category in the plant carousel instead plant products are suggested to be used in it. Change some layout organization according to the prioritization of the sections. Add a service page in the navigation bar.
+Wireframes - The feedback provided on the wireframe to remove the contact page from the navigation bar and breadcrumbs are missing on the website. There should be no plant category in the plant carousel instead plant products are suggested to be used in it. Change some layout organization according to the prioritization of the sections. Add a service page in the navigation bar. Also, changes in the name of plants page to product and includes a call-to-action for it advised to add on the outback nursery wireframe.
 
 ## Revisions
 
@@ -41,6 +41,17 @@ Wireframes - The feedback provided on the wireframe to remove the contact page f
 
 * Correct any errors in color utility classes.
 * Add namespacing to classes in the design-system.css file
+
+### Revisions for Wireframes:
+
+* Remove the contact page from the navigation bar as per feedback.
+* Ensure breadcrumbs are included on the website.
+* Replace the plant category in the plant carousel with plant products, as suggested.
+* Adjust layout organization based on section prioritization.
+* Add a service page to the navigation bar.
+* Add CTA for the product page.
+* Change the plants page name to products.
+
 
 ## Reflection
 
