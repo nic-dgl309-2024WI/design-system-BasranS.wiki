@@ -118,13 +118,20 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Add images of each plant individually
 * Add description and price
 
-3. Services Offered
+3. Promotion and Offers
+
+* Unlock Savings Now! (Heading)
+* Seasonal Offers
+* Plant images 
+* Offer information
+
+4. Services Offered
 
 * Order and Delivery
 * Get plant help at home
 * Call-to-action for services page (Need help?)
 
-4. Annette's favorite
+5. Annette's favorite
 
 * Top 10 list of distinct plant categories
 * Description
