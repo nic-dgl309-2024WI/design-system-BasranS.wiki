@@ -1,6 +1,6 @@
 # Testing Outback Nursery home page
 
-## Quality Assurance Testing
+# Quality Assurance Testing
 
 ## HTML and CSS code validation
 
