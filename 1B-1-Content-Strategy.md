@@ -108,9 +108,9 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 
 1. Categories
 
-* Glorify your gardens (Heading)
 * Feature each plant category separately
 * Give description
+* Glorify your gardens (CTA for plants page)
 
 2. Listing 
 
