@@ -52,7 +52,6 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Location map
 * Form
 * Social media links
-* Disclaimer
 * Copyright content
 
 ----
