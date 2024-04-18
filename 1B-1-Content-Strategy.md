@@ -150,7 +150,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Get your personalized gift (Heading)
 * Steps to get a certificate
 * Contact information
-* Call-to-action for Contact Us page (Give yourself a gift today!)
+* Call-to-action for Products page (Give yourself a gift today!)
 
 ----
 ### Guide
