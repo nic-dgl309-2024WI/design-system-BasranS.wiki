@@ -71,7 +71,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
   * Best-selling plants with image and name
   * Call-to-action for products page (Grab your happiness)
 
-3. Information
+3. Services
 
 * Clickable icons linked to different pages
    * Order and Delivery
@@ -103,6 +103,7 @@ Olivia needs a way to capture their garden's beauty effectively so that she can 
 * Give yourself a gift today! (Heading)
 * Steps to collect gift certificates in the list
 * Call-to-action for services page ("Unwrap Nature's gift")
+
 ----
 ### Products
 
