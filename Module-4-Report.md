@@ -27,4 +27,4 @@ Through this feedback process, I have learned the importance of paying close att
 
 * Revised the content strategy
 * Revised the design system old page content
-* Revised then sitemap
+* Revised the sitemap
