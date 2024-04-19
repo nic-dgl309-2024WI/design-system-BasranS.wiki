@@ -14,5 +14,12 @@ The implementation of namespaces and BEM methodology appears inconsistent, which
 
 
 
+
 ## Reflection
+
+
 ## Bonus Revisions
+
+* Revised the content strategy
+* Revised the design system old page content
+* Revised then sitemap
